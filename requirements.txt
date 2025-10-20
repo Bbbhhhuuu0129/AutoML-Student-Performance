@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+lazypredict @ git+https://github.com/shankarpandala/lazypredict.git
+optuna
+matplotlib
+joblib
